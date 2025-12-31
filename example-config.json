@@ -1,0 +1,12 @@
+{
+  "projectCode": "HSF",
+  "pipelineTimeout": 20,
+  "gameConfig": "Model.Cocos/assets/Json/GameConfig.json",
+  "buildTarget": "Model.Cocos",
+  "buildConfig": "Model.Cocos/BuildConfig.json",
+  "cocosVersion": "3.8.3",
+  "environment": "Test",
+  "bucketName": "ws-cocos-web-pdd5-slot-data",
+  "deployPath": "MahjongTag",
+  "forceConnect": true
+}

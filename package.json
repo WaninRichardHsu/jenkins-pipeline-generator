@@ -1,0 +1,24 @@
+{
+    "name": "jenkins-pipeline-generator",
+    "version": "1.0.0",
+    "description": "CLI tool to generate Jenkinsfile for Cocos projects",
+    "main": "index.js",
+    "bin": {
+        "jenkins-gen": "./bin/cli.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": ["jenkins", "jenkinsfile", "cocos", "pipeline", "generator", "cli"],
+    "author": "",
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "your-repo-url"
+    },
+    "type": "module",
+    "dependencies": {
+        "commander": "^14.0.2",
+        "inquirer": "^10.2.2"
+    }
+}
